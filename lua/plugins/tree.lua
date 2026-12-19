@@ -7,6 +7,8 @@ return {
     require('nvim-tree').setup({
       sync_root_with_cwd = true,
       hijack_netrw = false, -- keep :Ex (<leader>ex) opening netrw
+      filesystem_watchers = { enable = false },
+      git = { enable = false },
     })
     vim.keymap.set('n', '<leader>tv', ':NvimTreeToggle<CR>', { desc = 'Toggle tree view' })
   end,
